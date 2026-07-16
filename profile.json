@@ -1,0 +1,22 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "feynon (tiles.run)",
+  "slug": "feynon-tiles-run",
+  "repo": "professor-ori-feynon-tiles-run",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 1,
+  "active_days": 1,
+  "first_seen": "2026-04-14T18:25:41.961000+00:00",
+  "last_seen": "2026-04-14T18:25:41.961000+00:00",
+  "top_channels": [
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/feynon-tiles-run?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.546753+00:00"
+}
